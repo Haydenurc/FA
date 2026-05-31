@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>每日市场仪表盘</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+        .header .date {
+            margin-top: 8px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        .signal-box {
+            padding: 40px 20px;
+            text-align: center;
+            background: #20C997;
+            color: white;
+        }
+        .signal-box .action {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .signal-box .desc {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        .section {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 12px;
+        }
+        .account-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dashed #eee;
+        }
+        .account-row .label {
+            color: #666;
+        }
+        .account-row .value {
+            font-weight: bold;
+            color: #333;
+        }
+        .account-row .highlight {
+            color: #20C997;
+            font-size: 18px;
+        }
+        .advice {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #444;
+        }
+        .temp-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .temp-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .temp-item .num {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+        .temp-item .label {
+            font-size: 12px;
+            color: #666;
+            margin-top: 4px;
+        }
+        .footer {
+            padding: 15px;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>每日市场仪表盘</h1>
+            <div class="date">2026年04月30日</div>
+        </div>
+        
+        <div class="signal-box">
+            <div class="action">重仓</div>
+            <div class="desc">极度缩量+情绪冰点，反弹概率高</div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">你的账户建议（10万本金）</div>
+            <div class="account-row">
+                <span class="label">建议仓位</span>
+                <span class="value highlight">85%</span>
+            </div>
+            <div class="account-row">
+                <span class="label">ETF/股票市值</span>
+                <span class="value">85,000 元</span>
+            </div>
+            <div class="account-row">
+                <span class="label">保留现金</span>
+                <span class="value">15,000 元</span>
+            </div>
+            <div style="margin-top: 12px;">
+                <div class="advice">
+                    <strong>操作建议：</strong>重仓买入沪深300ETF，可配创业板ETF(159915)
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">市场温度参考</div>
+            <div class="temp-grid">
+                <div class="temp-item">
+                    <div class="num">5.7%</div>
+                    <div class="label">冰点聚集度</div>
+                </div>
+                <div class="temp-item">
+                    <div class="num">2.7%</div>
+                    <div class="label">沸点聚集度</div>
+                </div>
+                <div class="temp-item">
+                    <div class="num">27.5</div>
+                    <div class="label">量能比值</div>
+                </div>
+                <div class="temp-item">
+                    <div class="num">34.4%</div>
+                    <div class="label">量能上升占比</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            免责声明：本指标仅供参考，不构成投资建议。市场有风险，投资需谨慎。
+        </div>
+    </div>
+</body>
+</html>

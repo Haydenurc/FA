@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>每日市场仪表盘 - 2026-05-22</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+        .header .date {
+            margin-top: 8px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        .history-banner {
+            background: #e74c3c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .signal-box {
+            padding: 40px 20px;
+            text-align: center;
+            background: #FFC107;
+            color: white;
+        }
+        .signal-box .action {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .signal-box .desc {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        .section {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 12px;
+        }
+        .account-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dashed #eee;
+        }
+        .account-row .label {
+            color: #666;
+        }
+        .account-row .value {
+            font-weight: bold;
+            color: #333;
+        }
+        .account-row .highlight {
+            color: #FFC107;
+            font-size: 18px;
+        }
+        .advice {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #444;
+        }
+        .temp-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .temp-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .temp-item .num {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+        .temp-item .label {
+            font-size: 12px;
+            color: #666;
+            margin-top: 4px;
+        }
+        .backtest-box {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 10px;
+        }
+        .backtest-box .title {
+            font-weight: bold;
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        .backtest-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0;
+            border-bottom: 1px dashed #ffc107;
+        }
+        .validation {
+            margin-top: 12px;
+            padding: 10px;
+            background: #e8f5e9;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .footer {
+            padding: 15px;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class='history-banner'>历史回测模式: 2026-05-22</div>
+        
+        <div class="header">
+            <h1>每日市场仪表盘</h1>
+            <div class="date">2026-05-22</div>
+        </div>
+        
+        <div class="signal-box">
+            <div class="action">观望</div>
+            <div class="desc">市场处于常态震荡</div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">你的账户建议（10万本金）</div>
+            <div class="account-row">
+                <span class="label">建议仓位</span>
+                <span class="value highlight">50%</span>
+            </div>
+            <div class="account-row">
+                <span class="label">ETF/股票市值</span>
+                <span class="value">50,000 元</span>
+            </div>
+            <div class="account-row">
+                <span class="label">保留现金</span>
+                <span class="value">50,000 元</span>
+            </div>
+            <div style="margin-top: 12px;">
+                <div class="advice">
+                    <strong>操作建议：</strong>持有现有仓位，暂不操作
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">市场温度参考</div>
+            <div class="temp-grid">
+                <div class="temp-item">
+                    <div class="num">2.2%</div>
+                    <div class="label">冰点聚集度</div>
+                </div>
+                <div class="temp-item">
+                    <div class="num">4.3%</div>
+                    <div class="label">沸点聚集度</div>
+                </div>
+                <div class="temp-item">
+                    <div class="num">29.4</div>
+                    <div class="label">量能比值</div>
+                </div>
+                <div class="temp-item">
+                    <div class="num">51.5%</div>
+                    <div class="label">量能上升占比</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">历史回测验证</div>
+            <div class="backtest-box">
+                <div class="title">2026-05-22 之后实际走势</div>
+                
+                <div class="backtest-row">
+                    <span>5日后</span>
+                    <span style="color:#999;">数据不足</span>
+                </div>
+                <div class="backtest-row">
+                    <span>10日后</span>
+                    <span style="color:#999;">数据不足</span>
+                </div>
+                <div class="backtest-row">
+                    <span>20日后</span>
+                    <span style="color:#999;">数据不足</span>
+                </div>
+                <div class="backtest-row">
+                    <span>60日后</span>
+                    <span style="color:#999;">数据不足</span>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="footer">
+            免责声明：本指标仅供参考，不构成投资建议。市场有风险，投资需谨慎。
+        </div>
+    </div>
+</body>
+</html>
